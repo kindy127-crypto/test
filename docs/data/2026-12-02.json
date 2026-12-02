@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Signal Protocol and Post-Quantum Ratchets",
+      "summary": "637 points on Hacker News",
+      "url": "https://signal.org/blog/spqr/",
+      "date": "2025-10-02",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Low-Temp 2D Semiconductors: A Chipmaking Shift",
+      "summary": "14 points on Hacker News",
+      "url": "https://spectrum.ieee.org/cdimensions-2d-semiconductors",
+      "date": "2025-07-21",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "New battery-free technology can power devices using ambient RF signals",
+      "summary": "84 points on Hacker News",
+      "url": "https://news.nus.edu.sg/nus-researchers-develop-new-battery-free-technology/",
+      "date": "2025-03-02",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Trump says new tariffs on computer chips, semiconductors coming 'soon'",
+      "summary": "22 points on Hacker News",
+      "url": "https://www.washingtonpost.com/technology/2025/01/28/trump-tariffs-chips-semiconductors-taiwan/",
+      "date": "2025-01-28",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Willow, Our Quantum Chip",
+      "summary": "1410 points on Hacker News",
+      "url": "https://blog.google/technology/research/google-willow-quantum-chip/",
+      "date": "2024-12-09",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ultraprecise method of aligning 3D semiconductor chips invented",
+      "summary": "170 points on Hacker News",
+      "url": "https://techxplore.com/news/2024-10-ultraprecise-method-aligning-3d-semiconductor.html",
+      "date": "2024-11-01",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Touvlo – Technical Interviewing for Hardware Engineers (By Humans)",
+      "summary": "31 points on Hacker News",
+      "url": "https://touvlo.co",
+      "date": "2024-05-06",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Launch HN: Radical (YC W23) – Autonomous high-altitude solar aircraft",
+      "summary": "402 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=37901120",
+      "date": "2023-10-16",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Toyota’s advanced battery technology roadmap",
+      "summary": "40 points on Hacker News",
+      "url": "https://newsroom.toyota.eu/toyotas-advanced-battery-technology-roadmap/",
+      "date": "2023-09-14",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA, NIST, and post-quantum crypto: my second lawsuit against the US government",
+      "summary": "974 points on Hacker News",
+      "url": "http://blog.cr.yp.to/20220805-nsa.html",
+      "date": "2022-08-05",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Senate passes bipartisan bill to subsidize U.S.-made semiconductor chips",
+      "summary": "377 points on Hacker News",
+      "url": "https://www.washingtonpost.com/politics/2022/07/27/senate-chips-funding-bill-pass/",
+      "date": "2022-07-27",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Spain Plans to Invest $12.4B in Chips, Semiconductors",
+      "summary": "19 points on Hacker News",
+      "url": "https://www.bloomberg.com/news/articles/2022-04-04/spain-plans-to-invest-12-4-billion-in-chips-semiconductors",
+      "date": "2022-04-04",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are you explicitly expecting from tech in 2022?",
+      "summary": "11 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=29296316",
+      "date": "2021-11-21",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Making semiconductor chips in India, for the world",
+      "summary": "8 points on Hacker News",
+      "url": "https://economictimes.indiatimes.com/tech/tech-bytes/making-semiconductor-chips-in-india-for-the-world/articleshow/85940907.cms",
+      "date": "2021-09-09",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Robot Sticks to Ceilings by Vibrating a Flexible Disc",
+      "summary": "347 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/robot-sticks-to-ceilings",
+      "date": "2021-06-04",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ford cuts F-150 pickup truck production due to semiconductor chip shortage",
+      "summary": "36 points on Hacker News",
+      "url": "https://www.cnbc.com/2021/02/04/ford-forced-to-cut-pickup-production-due-to-semiconductor-shortage-.html",
+      "date": "2021-02-04",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "China’s Drive to Make Semiconductor Chips Is Failing",
+      "summary": "13 points on Hacker News",
+      "url": "https://foreignpolicy.com/2020/12/14/china-technology-sanctions-huawei-chips-semiconductors/",
+      "date": "2020-12-29",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Insect-worn microcamera streams video to phone 120 meters away",
+      "summary": "373 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/uw-micro-camera",
+      "date": "2020-07-19",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Elon Musk aims to revolutionise battery technology",
+      "summary": "28 points on Hacker News",
+      "url": "https://www.bbc.co.uk/news/business-53067009",
+      "date": "2020-06-17",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "New Battery Technology Coming Soon – A Game Changer",
+      "summary": "28 points on Hacker News",
+      "url": "https://nikolamotor.com/press_releases/nikola-corporation-to-unveil-game-changing-battery-cell-technology-at-nikola-world-2020-67",
+      "date": "2019-11-19",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Quantum Supremacy Using a Programmable Superconducting Processor",
+      "summary": "701 points on Hacker News",
+      "url": "https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html",
+      "date": "2019-10-23",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Lithium-ion test results to be used as benchmarks for new battery technologies",
+      "summary": "68 points on Hacker News",
+      "url": "http://m.jes.ecsdl.org/content/166/13/A3031",
+      "date": "2019-09-08",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Teenager Finds Classical Alternative to Quantum Recommendation Algorithm",
+      "summary": "824 points on Hacker News",
+      "url": "https://www.quantamagazine.org/teenager-finds-classical-alternative-to-quantum-recommendation-algorithm-20180731/",
+      "date": "2018-07-31",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Darpa Wants Insect-Scale Robots for a Micro-Olympics",
+      "summary": "148 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/darpa-wants-your-insect-scale-robots-for-a-micro-olympics",
+      "date": "2018-07-20",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "I'm Scott Aaronson, quantum computing/computational complexity researcher. AMA",
+      "summary": "649 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=17425377",
+      "date": "2018-06-29",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Fearless Concurrency in Firefox Quantum",
+      "summary": "611 points on Hacker News",
+      "url": "https://blog.rust-lang.org/2017/11/14/Fearless-Concurrency-In-Firefox-Quantum.html",
+      "date": "2017-11-15",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Firefox Quantum Lands in Beta, Developer Edition",
+      "summary": "896 points on Hacker News",
+      "url": "https://blog.mozilla.org/blog/2017/09/26/firefox-quantum-beta-developer-edition/",
+      "date": "2017-09-26",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Battery technology may emerge as a trillion-dollar threat to credit markets",
+      "summary": "392 points on Hacker News",
+      "url": "http://www.bloomberg.com/news/articles/2016-10-18/batteries-may-trip-death-spiral-in-3-4-trillion-credit-market",
+      "date": "2016-10-23",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Who works in (mobile) robotics on HN?",
+      "summary": "10 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=11378604",
+      "date": "2016-03-29",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Origami Robot Folds Itself Up, Does Cool Stuff, Dissolves into Nothing",
+      "summary": "160 points on Hacker News",
+      "url": "http://spectrum.ieee.org/automaton/robotics/robotics-hardware/origami-robot-folds-itself-up-does-cool-stuff-dissolves-into-nothing",
+      "date": "2015-05-29",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Scoop: Apple explores selling its products through AI chatbots - Axios",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE8yZHVsVHgzTGxiOG5xcmhLSHlJNkp1c3RhY3hqX05ZcWhhRDZEdmlvemdRb1B4bjBFV09zbnlFRzlOeDBSR0pJNHNWT0FUV18yR3ltTjBEZHRpeG1tbG5Ca2trb1dkWl8zUVczN0NDQk",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yZHVsVHgzTGxiOG5xcmhLSHlJNkp1c3RhY3hqX05ZcWhhRDZEdmlvemdRb1B4bjBFV09zbnlFRzlOeDBSR0pJNHNWT0FUV18yR3ltTjBEZHRpeG1tbG5Ca2trb1dkWl8zUVczN0NDQkhuT3JrbkhYdGxXUQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "You can now use Claude by talking to your Apple Watch - TechCrunch",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUX",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Is Apple the Safe Haven in This AI Sell-Off? - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm9naDliZEpwdDZnVHRTVWdYM3NuQTFwOFNxZXVlaHlfa0kxWlBrVEc3ZDBmNzhzSzllb1VlUHMyZzhyQ1E1Ty1hblhuY0s2bTZoWGQxd1p6Q2wtM2c3dzlGOFBuaFVMR0tGallvY0",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm9naDliZEpwdDZnVHRTVWdYM3NuQTFwOFNxZXVlaHlfa0kxWlBrVEc3ZDBmNzhzSzllb1VlUHMyZzhyQ1E1Ty1hblhuY0s2bTZoWGQxd1p6Q2wtM2c3dzlGOFBuaFVMR0tGallvY0lEUFRqV0hnZXZHdFVCOThZeHU4RW9PbmNmRHhPWG1sQQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Anthropic Launches Claude App for Apple Watch - MacRumors",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "苹果首款折叠屏iPhone长哪样？最新爆料来了 - 财联社",
+      "summary": "苹果首款折叠屏iPhone长哪样？最新爆料来了&n",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByQm9HZUVXeHRmQnpuZm5YVV9ldlp5S2Q1YU50R0l4OUdmNm9SRFlYdjJiLWJaQ2VleTMzTk1XRk1RY2ZmWTBzVA?oc=5",
+      "date": "2026-11-30",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "苹果入门款iPhone 18e再曝新配置：或升级灵动岛，与iPhone 18搭载同款芯片 - 腾讯新闻",
+      "summary": "苹果入门款iPhone",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fc2xMZlJCRlU1TGt2b3VFTWFQLWxVSi15SENYb0RMMjNnQmV1dkZfRWhsYkRhWVFIZWZSVG1DLVQ0VlRlR0hKeHJLRnhsUi0wUGJwSThR?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "史上最贵的iPhone，为何经不住一折？日媒把它拆开了 - 观察者网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvUlZyWTdKcTA3Q0RQX0dldHo0NW16RkthNjFkODVYVXdmLWkyanV5T0gxOTBEcGgwQUp3MXk0OGd0RjR0TnN3M0Q1cm5MdjlsaDRZaTBsTVdLVnBfb01NdWNsbmk?oc=5\" target=\"",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvUlZyWTdKcTA3Q0RQX0dldHo0NW16RkthNjFkODVYVXdmLWkyanV5T0gxOTBEcGgwQUp3MXk0OGd0RjR0TnN3M0Q1cm5MdjlsaDRZaTBsTVdLVnBfb01NdWNsbmk?oc=5",
+      "date": "2026-11-30",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "存储芯片短缺冲击美国年末购物季：苹果、微软集体涨价，消费者为AI热潮买单 - 华尔街见闻",
+      "summary": "存储芯片短缺冲击美国年末购物季",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yQlk2S2V5dWpKQXR5dTJWaHZtVW1YLVJ4a3lubFNYMThBVWdMNFcxaU8wRGZ4cGxHdG9fR29fT012ZS1xUlpOSFN4bF9rUmZEQzZN?oc=5",
+      "date": "2026-11-26",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei has AI-RAN options that Ericsson and Nokia lack - Light Reading",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMC14TlFaWnJud0p3YnRmMkZXRWNPWWhVX1VKWHBIWmsyMlNEZk91RUYxSDFtMU44QnNSUVhRYXB1cVdxLWxNRE5TVDBsZF9MUVVydmFTX3pIbExmNHdpcnhKX2dXUGt6Q2lBVEtmbF",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMC14TlFaWnJud0p3YnRmMkZXRWNPWWhVX1VKWHBIWmsyMlNEZk91RUYxSDFtMU44QnNSUVhRYXB1cVdxLWxNRE5TVDBsZF9MUVVydmFTX3pIbExmNHdpcnhKX2dXUGt6Q2lBVEtmbFA3bGdnNHJiaTdhMWlPS25WWVNsVnZQUUlFM3Z2c3M1Zw?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei's Real 5G Microwave Backhaul Solution Wins \"Connectivity Solution of the Year\" at Africa Tech Festival 2026 - Huawei",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1aRFF3Q1ZDNFl5N1R1djFyMzhNenhLVXJLaTc3V01zQXRlN3ZUcmg3cjN5NGFJVGgwZFEtVEJPdzRpZ1RZOHBTcVhYTUEtOFZUX3FPbzFUSVRocGR5TVpmdUtOTk1PMlFSZXZRTzNrZW",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aRFF3Q1ZDNFl5N1R1djFyMzhNenhLVXJLaTc3V01zQXRlN3ZUcmg3cjN5NGFJVGgwZFEtVEJPdzRpZ1RZOHBTcVhYTUEtOFZUX3FPbzFUSVRocGR5TVpmdUtOTk1PMlFSZXZRTzNrZWtQZlM1enNrU0hR?oc=5",
+      "date": "2026-11-30",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei’s Widen the Wow Push Goes Global - NAI500",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9tay02LXVmVHhySVpKZXA1LWxtNjBtMzJ2bUlzOTFzRlRrQnFhd0hMMEVFYmJ0cWc3SWtiZXhIUlkxcWhCVjNHZzJNbS1kRjBoMjFkZ0l4djM0TGFaVnRQZHFpblFKUVZhdzhZNW5kNl",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tay02LXVmVHhySVpKZXA1LWxtNjBtMzJ2bUlzOTFzRlRrQnFhd0hMMEVFYmJ0cWc3SWtiZXhIUlkxcWhCVjNHZzJNbS1kRjBoMjFkZ0l4djM0TGFaVnRQZHFpblFKUVZhdzhZNW5kNlp2LUlmOGFQRnlYVE8?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei Mate 100 and Kirin 9060 Pro: H2 2027, Unconfirmed - shattered.io",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW5UM0d4eWJpS3NmX3RNWk9fV3ZLVnlxWTNhR3Nhb3JRdUdGVGFaZ1g0LUJiekFwbUpCbzhPYzkzRG5TaGtocFV4QmxCWjVUdUVmX1lvSWttLVZaQXdOb2dzbXBYZ3YxNDN4TUw4ND",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW5UM0d4eWJpS3NmX3RNWk9fV3ZLVnlxWTNhR3Nhb3JRdUdGVGFaZ1g0LUJiekFwbUpCbzhPYzkzRG5TaGtocFV4QmxCWjVUdUVmX1lvSWttLVZaQXdOb2dzbXBYZ3YxNDN4TUw4NDRPcGRYZ0lUdDZZY1NuUEZUUGhWbkNuVGFkczRTcXRB?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "昇腾，起势！ - 手机新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1RseEF6b1loTEE3UTU1RjRlNXI3cGVxYjhfRFFYVkwyUlh5aElOYlZnVVZXM3NWU0JxVzhtX3BPMThnV3pLSGo1NHJTVEJmT2VCVVdFSlh2UkczOTktWXpKcEpXUlNxQWVKTWNZSX",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1RseEF6b1loTEE3UTU1RjRlNXI3cGVxYjhfRFFYVkwyUlh5aElOYlZnVVZXM3NWU0JxVzhtX3BPMThnV3pLSGo1NHJTVEJmT2VCVVdFSlh2UkczOTktWXpKcEpXUlNxQWVKTWNZSXE2QnNSSXFpcW5zZDZYbnlWREJn?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "华为"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "DeepSeek开源华为昇腾生产级推理代码 国产算力大提速 - 驱动之家",
+      "summary": "DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wM25Cb1lUSXRUM2hkZFNMWGRQNVVZdC1PbWs2YVotdWdKOUVHMHBYVnZzckd1SlUxYzlMckVIZDZJMVlMQmwxaU5JeWR5Sk1XUi1HNWlMSHA?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "华为"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "DeepSeek称在华为昇腾平台实现全球第一梯队经济性 - C114通信网",
+      "summary": "DeepSeek称在华为昇腾平台",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rdG5lNktiS3ZTSTVZRWRURW1LRjF3aWFYVUtmNWxGS2pJOXBHRXY0Qm5wYXpzR2U1YzhmUnJ0SXlWUmxsUnBuX2RzdzA0Qkt4Z2c?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+        "华为"
+      ]
+    }
+  ]
+}
