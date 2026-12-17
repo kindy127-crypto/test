@@ -3,194 +3,10 @@
   "items": [
     {
       "source": "arxiv",
-      "title": "Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks",
-      "summary": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite entanglement-generation and quantum-memory resources, and stringent fidelity require",
-      "url": "http://arxiv.org/abs/2612.25149v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.NI"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot",
-      "url": "http://arxiv.org/abs/2612.25144v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Classical Verification of Quantum Computation without Structure",
-      "summary": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledg",
-      "url": "http://arxiv.org/abs/2612.25138v1",
-      "date": "2026-12-15",
-      "tags": [
-        "quant-ph"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
-      "summary": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this p",
-      "url": "http://arxiv.org/abs/2612.25131v1",
-      "date": "2026-12-15",
-      "tags": [
-        "eess.SY",
-        "math.OC"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho",
-      "url": "http://arxiv.org/abs/2612.25122v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
-      "summary": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay",
-      "url": "http://arxiv.org/abs/2612.25117v1",
-      "date": "2026-12-15",
-      "tags": [
-        "eess.SY"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Quantum computing of scalar field cosmology",
-      "summary": "We explore the use of quantum computing methods in minisuperspace models of scalar field cosmology within a flat FRW background. Starting from the Wheeler-DeWitt constraint, we construct truncated Ham",
-      "url": "http://arxiv.org/abs/2612.25098v1",
-      "date": "2026-12-15",
-      "tags": [
-        "gr-qc",
-        "quant-ph"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Exact quantum capacities of low-noise bosonic Gaussian channels",
-      "summary": "For every positive photon budget, we determine the unassisted quantum capacity of thermal attenuators, noisy amplifiers, and additive Gaussian noise channels in explicit low-noise regions. Product the",
-      "url": "http://arxiv.org/abs/2612.25094v1",
-      "date": "2026-12-15",
-      "tags": [
-        "quant-ph",
-        "math-ph",
-        "physics.optics"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks.",
-      "url": "http://arxiv.org/abs/2612.25084v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
-      "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scor",
-      "url": "http://arxiv.org/abs/2612.25079v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.LG",
-        "cs.CE",
-        "math.DS"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Blackbody photons resolve the orientation of a cubic quantum rotor",
-      "summary": "For a quantum rotor formed by a homogeneous, isotropic dielectric cube, the electric-dipole polarizability is isotropic, so elastic dipole scattering cannot distinguish its orientations. Beyond the el",
-      "url": "http://arxiv.org/abs/2612.25076v1",
-      "date": "2026-12-15",
-      "tags": [
-        "quant-ph"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Dynamic Modeling of Lettuce Growth Responses to Time-Varying Light Inputs: A Nonlinear State-Space Approach",
-      "summary": "Daily images can reveal how greenhouse crops respond to changing light conditions before harvest. This paper reports the results of combining camera measurements and light records to estimate projecte",
-      "url": "http://arxiv.org/abs/2612.25062v1",
-      "date": "2026-12-15",
-      "tags": [
-        "eess.SY",
-        "eess.IV"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
-      "summary": "Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of tr",
-      "url": "http://arxiv.org/abs/2612.25046v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
-      "summary": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot tria",
-      "url": "http://arxiv.org/abs/2612.25045v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.CV",
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
-      "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust",
-      "url": "http://arxiv.org/abs/2612.25038v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios",
-      "summary": "Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a challenging task. We address this task using a MARL approach that learns a driving policy based on ",
-      "url": "http://arxiv.org/abs/2612.25028v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned",
-      "url": "http://arxiv.org/abs/2612.24998v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for gene",
-      "url": "http://arxiv.org/abs/2612.24999v1",
-      "date": "2026-12-15",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-",
+      "url": "http://arxiv.org/abs/2612.27229v1",
+      "date": "2026-12-16",
       "tags": [
         "cs.RO",
         "cs.CV"
@@ -198,128 +14,309 @@
     },
     {
       "source": "arxiv",
-      "title": "Weight-Space In-Context Reinforcement Learning",
-      "summary": "Supervised in-context reinforcement learning (ICRL) agents--such as Algorithm Distillation (AD), Decision-Pretrained Transformers (DPT), and Recurrent Algorithm Distillation (RAD)--invoke a sequence m",
-      "url": "http://arxiv.org/abs/2612.24990v1",
-      "date": "2026-12-15",
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to ob",
+      "url": "http://arxiv.org/abs/2612.27228v1",
+      "date": "2026-12-16",
       "tags": [
-        "cs.LG",
-        "cs.RO"
+        "cs.CV"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Mixed-Dimensional Graph Coordination for Resource-Constrained Ground-Aerial Agricultural Teams",
-      "summary": "This paper presents a mixed-dimensional graph-based mission coordination framework for heterogeneous ground-aerial robot teams which performing energy- and payload-constrained agricultural field opera",
-      "url": "http://arxiv.org/abs/2612.24982v1",
-      "date": "2026-12-15",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "date": "2026-12-16",
       "tags": [
         "cs.RO",
-        "cs.MA",
-        "eess.SY"
+        "cs.AI",
+        "cs.CV"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Dissipative cat qubits without buffer modes",
-      "summary": "Engineered dissipation autonomously protects quantum information, most prominently in dissipative cat qubits, where a lossy buffer mode turns a nonlinear interaction into two-photon dissipation. In re",
-      "url": "http://arxiv.org/abs/2612.24978v1",
-      "date": "2026-12-15",
+      "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
+      "summary": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of",
+      "url": "http://arxiv.org/abs/2612.27222v1",
+      "date": "2026-12-16",
       "tags": [
-        "quant-ph",
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
+      "summary": "Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive",
+      "url": "http://arxiv.org/abs/2612.27216v1",
+      "date": "2026-12-16",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Two-way quantum and secret-key capacities of bosonic channels",
+      "summary": "We reduce the two-way quantum and secret-key capacities of arbitrary memoryless bosonic channels to state distillation. Under a mean photon constraint the capacities are the suprema of distillable ent",
+      "url": "http://arxiv.org/abs/2612.27191v1",
+      "date": "2026-12-16",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation",
+      "summary": "Interpolating splines are used in many domains, from industrial robotics to boundary value problems. While higher degree splines are smoother and have more degrees of freedom, they are well known to b",
+      "url": "http://arxiv.org/abs/2612.27176v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.MS",
+        "math.NA"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a maj",
+      "url": "http://arxiv.org/abs/2612.27170v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry",
+      "summary": "Charge sharing in pixelated semiconductor detectors affects the reconstruction of gamma-ray interactions in Compton imaging and polarimetry. The initial ionization track and subsequent cloud expansion",
+      "url": "http://arxiv.org/abs/2612.27164v1",
+      "date": "2026-12-16",
+      "tags": [
+        "physics.ins-det",
+        "astro-ph.IM"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Soft-photon resummation with leading-logarithmic collinear accuracy to all orders",
+      "summary": "Precision QED calculations of demonstrated logarithmic accuracy are needed across high-energy physics and are particularly important for future $e^+e^-$ colliders. The most accurate results are typica",
+      "url": "http://arxiv.org/abs/2612.27148v1",
+      "date": "2026-12-16",
+      "tags": [
+        "hep-ph",
+        "hep-ex"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Magic gates below the color code threshold",
+      "summary": "Large-scale quantum computation requires suppressing logical error rates, which can be done by increasing the distance of an error correcting code as long as physical error rates are below a certain t",
+      "url": "http://arxiv.org/abs/2612.27134v1",
+      "date": "2026-12-16",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Learning Gaussian boson sampling experiments from their samples",
+      "summary": "Gaussian boson sampling (GBS) distributions are hard to compute and, at low loss, are believed to be hard to sample from classically, which makes it difficult to assess what an experiment has actually",
+      "url": "http://arxiv.org/abs/2612.27128v1",
+      "date": "2026-12-16",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Interplay of proximity-induced superconductivity and heating in multi-terminal topological insulator-superconductor hybrids",
+      "summary": "Hybrid systems combining superconductors with topological materials provide a promising route towards topological superconductivity, but experimental progress is often limited by interface quality and",
+      "url": "http://arxiv.org/abs/2612.27094v1",
+      "date": "2026-12-16",
+      "tags": [
         "cond-mat.mes-hall"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
-      "summary": "In standard analyses, the secret key rate of decoy-state BB84 quantum key distribution is limited by how tightly one can upper bound the phase-error rate of the single-photon signals. Such a bound dep",
-      "url": "http://arxiv.org/abs/2612.24964v1",
-      "date": "2026-12-15",
+      "title": "Bulk superconducting gap and pair-breaking excitation in bilayer nickelates",
+      "summary": "The energy scale and structure of the superconducting gap hold the key to the pairing mechanism of unconventional superconductors. In the bilayer nickelates, superconductivity under pressure sets in a",
+      "url": "http://arxiv.org/abs/2612.27090v1",
+      "date": "2026-12-16",
       "tags": [
-        "quant-ph"
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",
-      "summary": "Physical memory that is usually treated as an imperfection in quantum devices may be useful for temporal processing. We set out how to test this for quantum neuromorphic hardware built from photonic q",
-      "url": "http://arxiv.org/abs/2612.24948v1",
-      "date": "2026-12-15",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires ",
+      "url": "http://arxiv.org/abs/2612.27082v1",
+      "date": "2026-12-16",
       "tags": [
-        "quant-ph",
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider",
+      "summary": "We study the discovery and the spin determination of Dirac magnetic monopoles of spin 0, $\\frac12$ and 1 at a muon collider with $\\sqrt{s} = 3$, 7.6 and 10~TeV. The monopole pairs are produced in Drel",
+      "url": "http://arxiv.org/abs/2612.27080v1",
+      "date": "2026-12-16",
+      "tags": [
+        "hep-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Global classification and local spatial resolution of mixed-dimensional topological phases",
+      "summary": "Topological phases can emerge in states bound to low-dimensional interfaces embedded in a higher dimensional substrate. When multiple interfaces are present, hybridisation between the bound states can",
+      "url": "http://arxiv.org/abs/2612.27079v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Are we aligned yet?",
+      "summary": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural r",
+      "url": "http://arxiv.org/abs/2612.27075v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "q-bio.NC"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+      "summary": "The ability to track rapidly moving drones in real time using Long-Wave Infrared (LWIR) videos is crucial for civil and military applications. Unfortunately, the behavior of current algorithms on tiny",
+      "url": "http://arxiv.org/abs/2612.27072v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Programmable temporal and spatiotemporal optical diffraction gratings",
+      "summary": "Optical diffraction gratings redistribute light among discrete momentum states. Their temporal counterparts promise analogous control over frequency, but they require modulation that is strong, ultraf",
+      "url": "http://arxiv.org/abs/2612.27061v1",
+      "date": "2026-12-16",
+      "tags": [
         "physics.optics"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Large-photon-energy asymptotics of the Bethe logarithm for arbitrary Coulomb systems",
-      "summary": "The Bethe logarithm, the key quantity of the leading quantum-electrodynamic correction to bound-state energies, is evaluated most accurately as an integral over the virtual-photon energy $k$, with the",
-      "url": "http://arxiv.org/abs/2612.24941v1",
-      "date": "2026-12-15",
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "summary": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically gro",
+      "url": "http://arxiv.org/abs/2612.27056v1",
+      "date": "2026-12-16",
       "tags": [
-        "physics.atom-ph",
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations",
+      "summary": "Physical human-robot interaction (pHRI) in dual-arm manipulation requires reliable force feedback and adaptive compliance. However, force and torque sensors increase hardware costs and usually are qui",
+      "url": "http://arxiv.org/abs/2612.27036v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+      "summary": "Reconstructing 3D hand motion from RGB videos is fundamental to turning human demonstrations into data for robot learning. While recent methods recover plausible hand shapes, they lack knowledge of ho",
+      "url": "http://arxiv.org/abs/2612.27022v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Casimir--Lifshitz response to Lorentz violation in finite dielectric slabs",
+      "summary": "We study the zero-temperature Casimir--Lifshitz interaction between finite dispersive dielectric slabs in the parity-even photon sector of the minimal Standard-Model Extension that is nonbirefringent ",
+      "url": "http://arxiv.org/abs/2612.26999v1",
+      "date": "2026-12-16",
+      "tags": [
+        "hep-th",
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study of Warfarin Metabolism by CYP2C9",
+      "summary": "Predicting drug metabolism from first principles remains a major challenge in pharmaceutical research, owing to the complex electronic structure of catalytic centers and their interplay with the prote",
+      "url": "http://arxiv.org/abs/2612.26986v1",
+      "date": "2026-12-16",
+      "tags": [
         "physics.chem-ph"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Space-Time Robustness and Synthesis for Event-Based Signal Temporal Logic",
-      "summary": "Control synthesis from high-level specifications enables robots to perform complex, time-dependent tasks. When the tasks are given as Signal Temporal Logic (STL) specifications, we can further reason ",
-      "url": "http://arxiv.org/abs/2612.24940v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent ",
-      "url": "http://arxiv.org/abs/2612.24939v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
-      "summary": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied underst",
-      "url": "http://arxiv.org/abs/2612.24933v1",
-      "date": "2026-12-15",
-      "tags": [
-        "cs.RO"
-      ]
-    },
-    {
-      "source": "arxiv",
-      "title": "Overcoming Thermal Noise with Quantum Imaging with Undetected Photons",
-      "summary": "Infrared imaging is fundamentally constrained by thermal background radiation and detector noise, particularly when imaging objects that themselves emit strongly in the infrared. Here we demonstrate q",
-      "url": "http://arxiv.org/abs/2612.24931v1",
-      "date": "2026-12-15",
+      "title": "Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits",
+      "summary": "Magic states are a fundamental resource for fault-tolerant quantum computation, and their stabilizer rank plays a central role in determining the efficiency of classical simulation of quantum circuits",
+      "url": "http://arxiv.org/abs/2612.26983v1",
+      "date": "2026-12-16",
       "tags": [
         "quant-ph"
       ]
     },
     {
       "source": "arxiv",
-      "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
-      "summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed ",
-      "url": "http://arxiv.org/abs/2612.24876v1",
-      "date": "2026-12-15",
+      "title": "Efficient Graph-based Tactile Processing with Canonical Marker Coding",
+      "summary": "Graph-based processing methods are a natural fit for the discrete marker features of marker-vision-based tactile sensor (marker-VBTS). However, current methods assign each marker an index from its pre",
+      "url": "http://arxiv.org/abs/2612.26967v1",
+      "date": "2026-12-16",
       "tags": [
-        "cs.LG"
+        "cs.RO"
       ]
     },
     {
       "source": "arxiv",
-      "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
-      "summary": "Vision-language-action models (VLAs) have become remarkably capable at visually guided manipulation, yet they still struggle with contact-rich tasks such as insertion and pressing, which depend on how",
-      "url": "http://arxiv.org/abs/2612.24864v1",
-      "date": "2026-12-15",
+      "title": "Robust Cross-Validation for Regression under Covariate Perturbations",
+      "summary": "In sensor monitoring, cybersecurity, and artificial intelligence, covariate perturbations from measurement noise or deliberate manipulation can severely degrade regression predictions. Ordinary cross-",
+      "url": "http://arxiv.org/abs/2612.26949v1",
+      "date": "2026-12-16",
+      "tags": [
+        "stat.ME",
+        "math.ST",
+        "stat.ML"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+      "summary": "At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed R",
+      "url": "http://arxiv.org/abs/2612.26945v1",
+      "date": "2026-12-16",
       "tags": [
         "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+      "summary": "Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherWM, which adapts 33B MiniMax-H3 through explicit tran",
+      "url": "http://arxiv.org/abs/2612.26939v1",
+      "date": "2026-12-16",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
       ]
     },
     {
@@ -624,9 +621,9 @@
     },
     {
       "source": "tech_corps",
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it - CNBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3FoalQ3NTFYbUhMbTdSZUVDQ3Y4N1ZtQ0VHTTZPdDc4N0VqcWZoLVNBQk1SXy1nbTNBcGdKRjBKMko1cFU1Z1ZudkFCSU9OakdIX0V3OEY0Sk85Ujk5ZWF3aURoN2ZGa3ZjbEl6bk",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3FoalQ3NTFYbUhMbTdSZUVDQ3Y4N1ZtQ0VHTTZPdDc4N0VqcWZoLVNBQk1SXy1nbTNBcGdKRjBKMko1cFU1Z1ZudkFCSU9OakdIX0V3OEY0Sk85Ujk5ZWF3aURoN2ZGa3ZjbEl6bkY3U2VLSnl0Qnoya3M1ZnJNS9IBhgFBVV95cUxOZ05tT01DNlRjalh3RWNNT1dNWFh5X2hXUXZVWHhrOWhRcE0xRzhNMS1vanpPTi1nMllFZzdxZ1RCRFJiX0kxcVdONFAzb3lUMnhUWFh6R0wyUGVjUHpiQmQtNHNUZzJjRmZaajUyLS1TR0dOcVhDcXIzQkdIeTRZXzRBUEx6dw?oc=5",
+      "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
       "date": "2026-12-16",
       "tags": [
         "Apple"
@@ -634,29 +631,19 @@
     },
     {
       "source": "tech_corps",
-      "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWi15NnF4XzlPSWxldjlqdkZ6T0w1YlBrM1cwYjZwUFVFR1RkeS15VEctdGs3MnFtclVxUkRYejBUR09BbmtPMnpxRE05RTEzRUxSMTc4bXJKNk1RRjRWdXBMVXZ1U2lTSE1Td25VUU",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWi15NnF4XzlPSWxldjlqdkZ6T0w1YlBrM1cwYjZwUFVFR1RkeS15VEctdGs3MnFtclVxUkRYejBUR09BbmtPMnpxRE05RTEzRUxSMTc4bXJKNk1RRjRWdXBMVXZ1U2lTSE1Td25VUUdnaEw3Vnp5U3lIUHdDY0MwYVVWcTV5VW92RlgtVElUWUtKQnlZa0tUUjNCQzlRMFJCQ2c4aTV2a2trYlFMOFVOaWVFVVJjNFFDVkVHV2ZldjV0XzUwb1BlemJCdndmSUpa?oc=5",
-      "date": "2026-12-16",
+      "title": "Apple’s iPhone gift will give another $2.5 trln - Breakingviews",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTdtbU1CdHppcTlPNmdyWlpEamZTNFMtYkpUNEozRjNVb0xBZTg1UThDdWIzWXZYVGx2a1NaWGtpTDJBUWdMV0NVNU5PVi15T3hoaWdfYWFESWgwU0FxdTNBSDhrdktIdnVqaUZVTU",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTdtbU1CdHppcTlPNmdyWlpEamZTNFMtYkpUNEozRjNVb0xBZTg1UThDdWIzWXZYVGx2a1NaWGtpTDJBUWdMV0NVNU5PVi15T3hoaWdfYWFESWgwU0FxdTNBSDhrdktIdnVqaUZVTUZKSkJVOTVTVVdUU285S0g3SXl5RGw4QmtzRHBKbWJwajRDTXd2Z1N6dG5sUkhrZkxOWHd1M21R?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "Apple"
       ]
     },
     {
       "source": "tech_corps",
-      "title": "Apple just gave everyone a way to block rogue AI agents. Here’s how to use it - Fast Company",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjRoVzQyMk5iNHJaT3RIVVRVZFpiLW5LMHVKby1FZ1NWZG1QY1Z5aWVIV2NKdWFiTTNtcUF4UmJzVW1od3BPOEQ3TFdLbmFhMkxtZmZnVFhQR1ZIeWFGck9VX3dXZjZhNHlzN3hpU0",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjRoVzQyMk5iNHJaT3RIVVRVZFpiLW5LMHVKby1FZ1NWZG1QY1Z5aWVIV2NKdWFiTTNtcUF4UmJzVW1od3BPOEQ3TFdLbmFhMkxtZmZnVFhQR1ZIeWFGck9VX3dXZjZhNHlzN3hpU0FTMVdORm8zY3JLbW5BQklGRGtGVlhKZUEwam1rUklYakJCLTJ2bVZiSGx1MjFkVHhielN6QXJfaDdpazQzYnVubXREbjNFcjV2YVA4ZzlB?oc=5",
-      "date": "2026-12-16",
-      "tags": [
-        "Apple"
-      ]
-    },
-    {
-      "source": "tech_corps",
-      "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely - Bloomberg.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzg1U1dHbm0xVDk1Vko5eTFvR0xNVlU3OVIzSmJqRjF0YXRvZ2NxUGNNTFVTaXpYY0M3Q2VjOHFyRWpuX1pnRFFFVzU5NmhWcUhqcXdEYTczdFFST3VLbHZhdV9KTktGQ3lRdEZTMU",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzg1U1dHbm0xVDk1Vko5eTFvR0xNVlU3OVIzSmJqRjF0YXRvZ2NxUGNNTFVTaXpYY0M3Q2VjOHFyRWpuX1pnRFFFVzU5NmhWcUhqcXdEYTczdFFST3VLbHZhdV9KTktGQ3lRdEZTMUJtUmZ2U2I2OVdGdUpONEhyTEszVTNHZnpwdDZ1V09PendERWdXMWMwVzFHekQwbmZ5b0tpM0plNThSZlpwVnpqTkV2dG5ZeUxfT1E?oc=5",
+      "title": "Apple delays AI listening features for Apple Watch to 'address feedback' - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQbWd4Z0tpTVhZWS1xbFNBdEhUOVIwR0wxTWxFM1JNTjVnRk5DNW4xWEdRVFEzdHJXZkN4Q1FseFpHYkdrOTZ6QjgydHNCU24zVm1pTmNnMWRKTXlibDhZR1dvdEx6UTZ4bHFKSm5wVE",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbWd4Z0tpTVhZWS1xbFNBdEhUOVIwR0wxTWxFM1JNTjVnRk5DNW4xWEdRVFEzdHJXZkN4Q1FseFpHYkdrOTZ6QjgydHNCU24zVm1pTmNnMWRKTXlibDhZR1dvdEx6UTZ4bHFKSm5wVEJINE9FZVptN3pIbVRTRWxZZkc4MVdjbW9fM1dPR9IBkgFBVV95cUxNUWZKUjJUR24tcEdxUFltYXRDd0hCcjNWU0NrTVRReVAwclg2VFJFaGFQRGNJdTRjUGcyVm5lZWNBQ3ItNm9xX1cxU2dEb2kxRF9YbEJlTG91bW8tTGd6ckNYZkRxUDlIZ29FTERPTGNud1JnVm1WRXdleE82aVFsb3AwZmU4Y1VZZ1Vqc1NPWVlLUQ?oc=5",
       "date": "2026-12-14",
       "tags": [
         "Apple"
@@ -664,9 +651,19 @@
     },
     {
       "source": "tech_corps",
-      "title": "苹果致力于在美建端到端芯片供应链 属6000亿美元投资承诺 - 观点网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzZk5MVWVzaDYxS1llZjVLTVRHeHdFOE16Zy1RMllGZXhFaTNKNW5LNTM5cjVaLUZQOGR3ekZLSXh0QldyQUZDMzF3RWdHNXEzYUI4TjRaYVNXMHBCajZiU2tR?oc=5\" target=\"_bl",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzZk5MVWVzaDYxS1llZjVLTVRHeHdFOE16Zy1RMllGZXhFaTNKNW5LNTM5cjVaLUZQOGR3ekZLSXh0QldyQUZDMzF3RWdHNXEzYUI4TjRaYVNXMHBCajZiU2tR?oc=5",
+      "title": "Apple walks back release of AI tools that capture public conversations - SFGATE",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmdORGtycEpuVTVCY2hSNmp6bXJaVFphekwxc3FXNTJGaEUtZjhWcTRfc2Z1NHFPU2tCZXppbzVoZ0RoNW1GUFFMN1JmVDdUZk56US1SQng4R1hydkx1OGlCVVhhQVl4NEVrbEQ3U0",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmdORGtycEpuVTVCY2hSNmp6bXJaVFphekwxc3FXNTJGaEUtZjhWcTRfc2Z1NHFPU2tCZXppbzVoZ0RoNW1GUFFMN1JmVDdUZk56US1SQng4R1hydkx1OGlCVVhhQVl4NEVrbEQ3U0tRTzAzUXhmUHMxQl9ud0diYXVzc0xYdlhw?oc=5",
+      "date": "2026-12-16",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "苹果公司与美光科技宣布数十亿美元存储芯片协议 - 华尔街日报中文网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gJBVV95cUxPbU9MbHZrZlNOM3gzeVkxc1ZUSDRnaWFoMHZsNTRsaDcwSkpOOHgtUExXcVZUNzQ2Q0p1VmtnMFNaOW1meVJZWEVaLXNrXzNBU1lXcndaM0tnTjQ0UGlEZ2VNdURhbkNNVHhjLTFKOX",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPbU9MbHZrZlNOM3gzeVkxc1ZUSDRnaWFoMHZsNTRsaDcwSkpOOHgtUExXcVZUNzQ2Q0p1VmtnMFNaOW1meVJZWEVaLXNrXzNBU1lXcndaM0tnTjQ0UGlEZ2VNdURhbkNNVHhjLTFKOXdUX3ZHN0kyck5IaGxRQ2JVZVk1QWNCdXJ0Zm15MHJHV2ZCbmtBaHpGOHdyT3ZpUkdKR3B5UEktZ3JSMVVuR2dFa2NoU2ZnN3FSeXVKb0gwODdaNWlTeHl6S0g0MXhFNmFzZDFmMnN1c24tTTNsaTZ2QmtGSnRjN0tiZFo2LTR1R3RqNnV2M3FmRGVIZERIcXNzV1gwSEJWVTJYN1UzaUJtTEE3dUxjTU5kVjk3TmxjdkJ6T1ZPN001eTl1cGxzUHJaM1FwX1VEblRKam9pNDVRNzdkMm9obVBYc0dRUnE1V2xoNXkwRXc?oc=5",
       "date": "2026-12-16",
       "tags": [
         "苹果"
@@ -674,9 +671,9 @@
     },
     {
       "source": "tech_corps",
-      "title": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单 港美股资讯 - www.hstong.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wS1JfUWhSdm9zendtZUw2aDQ0d1paMXhKWXlaNDNCdllFcTQwTWVzYjVSY0pUSWlqNlNPSHF3QUJpbHJpbUc3ZEJGQl8yTk96cHBuRVpMWFdzN2JnNHRGZVdB?oc=5\" target=\"_bl",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wS1JfUWhSdm9zendtZUw2aDQ0d1paMXhKWXlaNDNCdllFcTQwTWVzYjVSY0pUSWlqNlNPSHF3QUJpbHJpbUc3ZEJGQl8yTk96cHBuRVpMWFdzN2JnNHRGZVdB?oc=5",
+      "title": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单 - 财联社",
+      "summary": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单<",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lVHhXZmNuLXFCZzZRWG9YeUtzRU5DMXhWZUg2NXRaRFJxTll3bzlVSXZKbmFkZTlaMFdaWkQtRkdvTno5NDczbQ?oc=5",
       "date": "2026-12-16",
       "tags": [
         "苹果"
@@ -684,32 +681,22 @@
     },
     {
       "source": "tech_corps",
-      "title": "苹果扩大与美光合作将在美国本土生产内存芯片- Apple 苹果 - cnBeta.COM",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ocFRLbC1WVU4zbEJsbFA4SW44UmE0LWdrekw5MURkeGVaU2FPY2JGaGNNOF9CZ2VWcDRFeVNZRXVXLVNTMGwzeDNFWTVONWJnTGV5Tkt4MmcyMzFpSGNEZA?oc=5\" target=\"_blan",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ocFRLbC1WVU4zbEJsbFA4SW44UmE0LWdrekw5MURkeGVaU2FPY2JGaGNNOF9CZ2VWcDRFeVNZRXVXLVNTMGwzeDNFWTVONWJnTGV5Tkt4MmcyMzFpSGNEZA?oc=5",
-      "date": "2026-12-16",
+      "title": "美光与苹果达成85亿美元存储芯片协议 美国半导体股周三大幅上涨 - 观点网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SmFpMGM0dmxmNUZoWlhQQXVmaWZweF9ralY1ZTJyUnpDa2szMGJxdDlNcWhvTFYzbFg5VG9hMGtsRExGVWlEZ2tmNHU5blhlWHlDOVN3V1FLd2YtV1Q2aA?oc=5\" target=\"_blan",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SmFpMGM0dmxmNUZoWlhQQXVmaWZweF9ralY1ZTJyUnpDa2szMGJxdDlNcWhvTFYzbFg5VG9hMGtsRExGVWlEZ2tmNHU5blhlWHlDOVN3V1FLd2YtV1Q2aA?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "苹果"
       ]
     },
     {
       "source": "tech_corps",
-      "title": "苹果 A7 处理器怎么样 A7 芯片参数性能介绍 - 中华网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wTFhSZ2g1RWQ0WGpDWGFkbnVQOVFBendNWm02SHlzYWFJN0NBOU8ybFplaHJZNnVTeGpOZEF6SXF5cTZYVGNXcnlCQWV1NWlpU2tBUi11ZWkxWjcyNmNKenJIODQyZw?oc=5\" targe",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wTFhSZ2g1RWQ0WGpDWGFkbnVQOVFBendNWm02SHlzYWFJN0NBOU8ybFplaHJZNnVTeGpOZEF6SXF5cTZYVGNXcnlCQWV1NWlpU2tBUi11ZWkxWjcyNmNKenJIODQyZw?oc=5",
-      "date": "2026-12-16",
+      "title": "苹果公司与美光科技达成85亿美元存储芯片战略合作协议 - 大河财立方",
+      "summary": "苹果公司与美光科技达成85亿美元",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zUWtNS2J3cmF6WWc5VTVzLXFjTEVWNnBJRXNOWURMcmVBckgtM2hhVlM3cTRmMHBsU3lYcnE4UmNOLU5sMzBJMWhHM3RYNmlGQ2c?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "苹果"
-      ]
-    },
-    {
-      "source": "tech_corps",
-      "title": "Huawei expects highest sales ever in 2026 despite best US efforts - Light Reading",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNk9JY2RhVUgyRDRFN2lSVGRpdE9iMjFzSmtjbHJRNUdBYnNFeWJFODNieGFCNGV3bHRTMzhkUlZpVklqWmZHM1g0RjBoNGtodGg3Z3YyWXJYVHBfYVE2azdHNTZYX2JKT203UlR4Qz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNk9JY2RhVUgyRDRFN2lSVGRpdE9iMjFzSmtjbHJRNUdBYnNFeWJFODNieGFCNGV3bHRTMzhkUlZpVklqWmZHM1g0RjBoNGtodGg3Z3YyWXJYVHBfYVE2azdHNTZYX2JKT203UlR4QzVKbDJESlFCbGQ4ZGUyRXR4czlmeUo4ODY5QmJBQTFuN0REZ3daVDh0c1loWmI1U3FUaG0xSm1IejY0TjBYYlhRcl9LSG8?oc=5",
-      "date": "2026-12-16",
-      "tags": [
-        "Huawei"
       ]
     },
     {
@@ -724,7 +711,17 @@
     },
     {
       "source": "tech_corps",
-      "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations - Bloomberg",
+      "title": "Huawei expects highest sales ever in 2026 despite best US efforts - Light Reading",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNk9JY2RhVUgyRDRFN2lSVGRpdE9iMjFzSmtjbHJRNUdBYnNFeWJFODNieGFCNGV3bHRTMzhkUlZpVklqWmZHM1g0RjBoNGtodGg3Z3YyWXJYVHBfYVE2azdHNTZYX2JKT203UlR4Qz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNk9JY2RhVUgyRDRFN2lSVGRpdE9iMjFzSmtjbHJRNUdBYnNFeWJFODNieGFCNGV3bHRTMzhkUlZpVklqWmZHM1g0RjBoNGtodGg3Z3YyWXJYVHBfYVE2azdHNTZYX2JKT203UlR4QzVKbDJESlFCbGQ4ZGUyRXR4czlmeUo4ODY5QmJBQTFuN0REZ3daVDh0c1loWmI1U3FUaG0xSm1IejY0TjBYYlhRcl9LSG8?oc=5",
+      "date": "2026-12-16",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations - Bloomberg.com",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQenhFa0FkYktrWlRNMFBXZlpXaG45ZU9wVTVDdEVuTV81cWR3bXdzZzNoaUppWTFneXRVUDU3NnNoUm80c21vemRRVGxTOUNzSDZ6WllVOW1lSlVJc1ZtcGFFOFFfbGE2LVQ3bnNST3",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenhFa0FkYktrWlRNMFBXZlpXaG45ZU9wVTVDdEVuTV81cWR3bXdzZzNoaUppWTFneXRVUDU3NnNoUm80c21vemRRVGxTOUNzSDZ6WllVOW1lSlVJc1ZtcGFFOFFfbGE2LVQ3bnNST3ZidEV4OEZjeFpDd2JDU0NZemJ1ZnV5LS11d0h2bDVqOWw1ZWZuWl9seGtNN24waThkWlhJdmZkdGlyX0JxRlJfTjIxeVU?oc=5",
       "date": "2026-12-12",
@@ -744,30 +741,30 @@
     },
     {
       "source": "tech_corps",
-      "title": "华为朱浩鹏：AI原生将重塑电信基础设施 - 通信世界网",
-      "summary": "华为朱浩鹏：AI原生将重塑电信基",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbXI3cENRckZERUQtZDZVNnlaeTlORG5UVWR0UHN1SW9LemstWWp6VlZMaHpmS3FvWW9ibm1Ba2t3WldkLWRXQWhRZmdvZ1pKa0E?oc=5",
-      "date": "2026-12-16",
+      "title": "福龙马携手华为云发布全新一代环卫机器人 - 中国科技网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBVTzhPN3l4SU13REY1S3dCYTE1VGtaRGNaMFhGeEVnUFp2WHM5Z0c5UVllV3Rka2FqcmktYl9YX3NiWWp5cXpQOGVRQzNFQVpqSlp4WjI5SlMwdU0zUjhLX0w0Ty1XeC12cWo0TjlRLT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVTzhPN3l4SU13REY1S3dCYTE1VGtaRGNaMFhGeEVnUFp2WHM5Z0c5UVllV3Rka2FqcmktYl9YX3NiWWp5cXpQOGVRQzNFQVpqSlp4WjI5SlMwdU0zUjhLX0w0Ty1XeC12cWo0TjlRLTQ?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "华为"
       ]
     },
     {
       "source": "tech_corps",
-      "title": "江苏电信携手华为发布5G-A大上行网络示范区，一张新网为雪后“金陵”上大分 - 新浪网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdGludjY2NlM1TjBUUnZKX3pQSzBfNHE5UHZlbEowQjY3bUFsejZBT0VoZkJxMVNzMndPd3RLTFo1emNSeWoyTTA5SzN3c3lWOG5ZcXNtdm9UNThpTEphbG1NUDUzR1RIYmNHNEM0V1",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdGludjY2NlM1TjBUUnZKX3pQSzBfNHE5UHZlbEowQjY3bUFsejZBT0VoZkJxMVNzMndPd3RLTFo1emNSeWoyTTA5SzN3c3lWOG5ZcXNtdm9UNThpTEphbG1NUDUzR1RIYmNHNEM0V1I?oc=5",
-      "date": "2026-12-16",
+      "title": "华为OSTA星芒 O1 Pro：AI 功能创新落在系统级这一层 - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDNLVUZfUUNsbnNJZnNHcWNnelkxLXV3YUdEYU9xTm9GcHNxTmlWRThYOXpBVnJGVmlTWjFwMmtRQlNPczdTMHRNRHY5aC1pSDJjczljZC1aRkk2TVBBN2xfS0RBRXRPeG01MGdKNk",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDNLVUZfUUNsbnNJZnNHcWNnelkxLXV3YUdEYU9xTm9GcHNxTmlWRThYOXpBVnJGVmlTWjFwMmtRQlNPczdTMHRNRHY5aC1pSDJjczljZC1aRkk2TVBBN2xfS0RBRXRPeG01MGdKNkJMbDA3Qmt0YXZOcU1IaWFqMQ?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "华为"
       ]
     },
     {
       "source": "tech_corps",
-      "title": "机器人不再只懂聊天 福龙马与华为云把AI送上扫街一线 - 中国经营网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jeDloNVBDWnVRTnJhLVBoOWd0RVl2VmJoZlRQZE9iMHF4ZkZIVmVVdUlTVkptMVRZTFVNbDFYaVhNblplUWYzeFh6UUgwMnFCOWEweU45aTg1R2JiX2Q0Y1BB?oc=5\" target=\"_bl",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jeDloNVBDWnVRTnJhLVBoOWd0RVl2VmJoZlRQZE9iMHF4ZkZIVmVVdUlTVkptMVRZTFVNbDFYaVhNblplUWYzeFh6UUgwMnFCOWEweU45aTg1R2JiX2Q0Y1BB?oc=5",
-      "date": "2026-12-16",
+      "title": "科学研究 - 【丰田的AI战略】一边自己研发，一边拥抱华为 - 客观日本",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNzhjTDh0NldKajl1MmJET2h3VTRCRkktd043SER2RXgwamRaNmdrV0xQZ2Z2Qm0yZXROVkNtMC1UZEhVYUZpMFZXOGZ2YWJ6MHJkbnJfV1AwMUJVSHVlOXllbVJXcVJuX0dqMWRnOX",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNzhjTDh0NldKajl1MmJET2h3VTRCRkktd043SER2RXgwamRaNmdrV0xQZ2Z2Qm0yZXROVkNtMC1UZEhVYUZpMFZXOGZ2YWJ6MHJkbnJfV1AwMUJVSHVlOXllbVJXcVJuX0dqMWRnOXZxLXhhbEhhbXJTQQ?oc=5",
+      "date": "2026-12-17",
       "tags": [
         "华为"
       ]
