@@ -1,0 +1,774 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "source": "arxiv",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th",
+      "url": "http://arxiv.org/abs/2612.45387v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Engineering rank and conditioning in programmable photonic spectrometers",
+      "summary": "Increasing the number of measurement configurations in a programmable photonic spectrometer does not necessarily increase the number of independently recoverable spectral channels or improve reconstru",
+      "url": "http://arxiv.org/abs/2612.45382v1",
+      "date": "2026-12-28",
+      "tags": [
+        "physics.optics"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and",
+      "url": "http://arxiv.org/abs/2612.45377v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Inferring Purpose from Visual Gaze",
+      "summary": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings",
+      "url": "http://arxiv.org/abs/2612.45369v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.CV",
+        "cs.RO",
+        "q-bio.NC"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly fo",
+      "url": "http://arxiv.org/abs/2612.45362v1",
+      "date": "2026-12-28",
+      "tags": [
+        "astro-ph.IM"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+      "summary": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection. We show",
+      "url": "http://arxiv.org/abs/2612.45360v1",
+      "date": "2026-12-28",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "summary": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phas",
+      "url": "http://arxiv.org/abs/2612.45358v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Radiation reaction in locally-constant, locally-monochromatic, locally-local and locally-general fields",
+      "summary": "We study quantum radiation reaction experienced by high-energy electrons passing through a pulsed plane wave background field $F_{μν}(t+z)$. Most existing methods are based on a locally-constant-field",
+      "url": "http://arxiv.org/abs/2612.45324v1",
+      "date": "2026-12-28",
+      "tags": [
+        "hep-ph",
+        "physics.plasm-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "summary": "Learning manipulation policies that generalize across objects and environments requires diverse interaction data at scale. Real-world data collection is costly due to the substantial robot time, skill",
+      "url": "http://arxiv.org/abs/2612.45318v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "$η_0$-RL Towards General Embodied Intelligence",
+      "summary": "Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents p",
+      "url": "http://arxiv.org/abs/2612.45317v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+      "summary": "Whole-body contact-rich manipulation, in which a robot interacts with an object through multiple contacts along its links, involves intermittent contacts that are difficult to reason about explicitly,",
+      "url": "http://arxiv.org/abs/2612.45315v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing",
+      "summary": "The Launch Adapter Ring (LAR) is a structural landmark that serves as a grasping interface and a distinct visual feature. Accurate and real-time detection of LAR is crucial for a successful robotic on",
+      "url": "http://arxiv.org/abs/2612.45295v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Robust Covert Communications in UAV Swarm-Assisted Heterogeneous IoT Networks",
+      "summary": "Heterogeneous Internet of Things (IoT) networks assisted by unmanned aerial vehicles (UAVs) operate across diverse protocols (e.g., WiFi, LoRa, and Zigbee) to collect and offload data from distributed",
+      "url": "http://arxiv.org/abs/2612.45292v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.NI"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+      "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This",
+      "url": "http://arxiv.org/abs/2612.45266v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
+      "summary": "Predictive simulations of superconducting heterostructures require reconciling mesoscopic length scales and sub-meV energy resolution with an atomistic description of interfacial electronic structure.",
+      "url": "http://arxiv.org/abs/2612.45240v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cond-mat.supr-con",
+        "cond-mat.mtrl-sci"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared contex",
+      "url": "http://arxiv.org/abs/2612.45239v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+      "summary": "The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with environmental parameters such as ambient temperature and air quality",
+      "url": "http://arxiv.org/abs/2612.45225v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.DC",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+      "summary": "Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it rema",
+      "url": "http://arxiv.org/abs/2612.45193v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Resilient Data Center Thermal Management: Cyberattacks and Real-Time Detection in Data-Center Cooling",
+      "summary": "The expansion of artificial intelligence and cloud services increases the need for secure, energy-efficient data-center cooling. However, false temperature readings or altered commands can change chil",
+      "url": "http://arxiv.org/abs/2612.45191v1",
+      "date": "2026-12-28",
+      "tags": [
+        "eess.SY"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Creation and detection of higher-order coherences in $^{87}$Rb by optical rotation in an unshielded cell",
+      "summary": "We present measurements of optical rotation signals that reflect coherences built up by pumping the $^{87}$Rb D$_1$ line in an anti-relaxation-coated, unshielded cell with a sequence of pulses at twic",
+      "url": "http://arxiv.org/abs/2612.45184v1",
+      "date": "2026-12-28",
+      "tags": [
+        "physics.atom-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+      "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy ",
+      "url": "http://arxiv.org/abs/2612.45163v1",
+      "date": "2026-12-28",
+      "tags": [
+        "eess.SY"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
+      "summary": "Precision insertion is a common task performed by Industrial manufacturing robots. Traditionally, such tasks are performed based on a periodic calibration that defines the mold pose, where the inserti",
+      "url": "http://arxiv.org/abs/2612.45141v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+      "summary": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real",
+      "url": "http://arxiv.org/abs/2612.45130v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Photon-scattering suppression in fast multi-atom tweezer imaging",
+      "summary": "Fast imaging is essential for probing quantum many-body dynamics and enabling rapid readout in neutral-atom quantum computing. Recent advances have pushed fluorescence imaging times into the microseco",
+      "url": "http://arxiv.org/abs/2612.45120v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cond-mat.quant-gas",
+        "physics.atom-ph",
+        "physics.optics"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
+      "summary": "Box embeddings of ontologies are trained so that zero loss certifies a logical model. What does such a certificate say about individuals when the rules have metric time windows and refer to measured d",
+      "url": "http://arxiv.org/abs/2612.45112v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.AI",
+        "cs.LG",
+        "cs.LO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Exact transducers from approximate unitaries with an application to the quantum Fourier transform",
+      "summary": "Transducers are a model of quantum computation that can sometimes represent bounded-error quantum computations exactly. An advantage of this is that approximate computations often require fewer resour",
+      "url": "http://arxiv.org/abs/2612.45088v1",
+      "date": "2026-12-28",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Nonreciprocal generation of magnon cat states via photon counting",
+      "summary": "Nonreciprocal generation of quantum states is of considerable interest in quantum physics and quantum information science. We propose a scheme for the nonreciprocal generation of magnon Schrödinger ca",
+      "url": "http://arxiv.org/abs/2612.45084v1",
+      "date": "2026-12-28",
+      "tags": [
+        "quant-ph"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
+      "summary": "Space robotic assembly and servicing are crucial capabilities for creating and maintaining in-space infrastructure for sustained operations on-orbit and for exploration of other celestial bodies such ",
+      "url": "http://arxiv.org/abs/2612.45080v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Gamification Is All You Need",
+      "summary": "We propose a cloud robotics architecture based on a persistent multiplayer world shared by human teachers and AI agents. HARIX Cloud Brain maintains the digital-twin world model. The super-agent plays",
+      "url": "http://arxiv.org/abs/2612.45075v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.RO"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "title": "Missing Value Imputation for Sensor Data Streams on Resource-constrained Devices [Extended Version]",
+      "summary": "Sensor data streams in the Internet of Things (IoT) often encounter missing values due to factors such as sensor instability and transmission failures, which degrade the performance of downstream appl",
+      "url": "http://arxiv.org/abs/2612.45051v1",
+      "date": "2026-12-28",
+      "tags": [
+        "cs.DB"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "930 points on Hacker News",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "date": "2026-12-03",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "summary": "2785 points on Hacker News",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "date": "2026-12-02",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "1009 points on Hacker News",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "date": "2026-12-02",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Low-Temp 2D Semiconductors: A Chipmaking Shift",
+      "summary": "14 points on Hacker News",
+      "url": "https://spectrum.ieee.org/cdimensions-2d-semiconductors",
+      "date": "2025-07-21",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "New battery-free technology can power devices using ambient RF signals",
+      "summary": "84 points on Hacker News",
+      "url": "https://news.nus.edu.sg/nus-researchers-develop-new-battery-free-technology/",
+      "date": "2025-03-02",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Trump threatens 25% tariffs on foreign cars and semiconductor chips",
+      "summary": "7 points on Hacker News",
+      "url": "https://www.theguardian.com/us-news/2025/feb/18/trump-tariffs-foreign-cars-semicondutor-chips",
+      "date": "2025-02-19",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Trump says new tariffs on computer chips, semiconductors coming 'soon'",
+      "summary": "22 points on Hacker News",
+      "url": "https://www.washingtonpost.com/technology/2025/01/28/trump-tariffs-chips-semiconductors-taiwan/",
+      "date": "2025-01-28",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Willow, Our Quantum Chip",
+      "summary": "1410 points on Hacker News",
+      "url": "https://blog.google/technology/research/google-willow-quantum-chip/",
+      "date": "2024-12-09",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ultraprecise method of aligning 3D semiconductor chips invented",
+      "summary": "170 points on Hacker News",
+      "url": "https://techxplore.com/news/2024-10-ultraprecise-method-aligning-3d-semiconductor.html",
+      "date": "2024-11-01",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Touvlo – Technical Interviewing for Hardware Engineers (By Humans)",
+      "summary": "31 points on Hacker News",
+      "url": "https://touvlo.co",
+      "date": "2024-05-06",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Launch HN: Radical (YC W23) – Autonomous high-altitude solar aircraft",
+      "summary": "402 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=37901120",
+      "date": "2023-10-16",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Toyota’s advanced battery technology roadmap",
+      "summary": "40 points on Hacker News",
+      "url": "https://newsroom.toyota.eu/toyotas-advanced-battery-technology-roadmap/",
+      "date": "2023-09-14",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA, NIST, and post-quantum crypto: my second lawsuit against the US government",
+      "summary": "974 points on Hacker News",
+      "url": "http://blog.cr.yp.to/20220805-nsa.html",
+      "date": "2022-08-05",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Spain Plans to Invest $12.4B in Chips, Semiconductors",
+      "summary": "19 points on Hacker News",
+      "url": "https://www.bloomberg.com/news/articles/2022-04-04/spain-plans-to-invest-12-4-billion-in-chips-semiconductors",
+      "date": "2022-04-04",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are you explicitly expecting from tech in 2022?",
+      "summary": "11 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=29296316",
+      "date": "2021-11-21",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Robot Sticks to Ceilings by Vibrating a Flexible Disc",
+      "summary": "347 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/robot-sticks-to-ceilings",
+      "date": "2021-06-04",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ford cuts F-150 pickup truck production due to semiconductor chip shortage",
+      "summary": "36 points on Hacker News",
+      "url": "https://www.cnbc.com/2021/02/04/ford-forced-to-cut-pickup-production-due-to-semiconductor-shortage-.html",
+      "date": "2021-02-04",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "China’s Drive to Make Semiconductor Chips Is Failing",
+      "summary": "13 points on Hacker News",
+      "url": "https://foreignpolicy.com/2020/12/14/china-technology-sanctions-huawei-chips-semiconductors/",
+      "date": "2020-12-29",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "China’s Drive to Make Semiconductor Chips Is Failing",
+      "summary": "7 points on Hacker News",
+      "url": "https://foreignpolicy.com/2020/12/14/china-technology-sanctions-huawei-chips-semiconductors/",
+      "date": "2020-12-14",
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Insect-worn microcamera streams video to phone 120 meters away",
+      "summary": "373 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/uw-micro-camera",
+      "date": "2020-07-19",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Elon Musk aims to revolutionise battery technology",
+      "summary": "28 points on Hacker News",
+      "url": "https://www.bbc.co.uk/news/business-53067009",
+      "date": "2020-06-17",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "New Battery Technology Coming Soon – A Game Changer",
+      "summary": "28 points on Hacker News",
+      "url": "https://nikolamotor.com/press_releases/nikola-corporation-to-unveil-game-changing-battery-cell-technology-at-nikola-world-2020-67",
+      "date": "2019-11-19",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Quantum Supremacy Using a Programmable Superconducting Processor",
+      "summary": "701 points on Hacker News",
+      "url": "https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html",
+      "date": "2019-10-23",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Lithium-ion test results to be used as benchmarks for new battery technologies",
+      "summary": "68 points on Hacker News",
+      "url": "http://m.jes.ecsdl.org/content/166/13/A3031",
+      "date": "2019-09-08",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Teenager Finds Classical Alternative to Quantum Recommendation Algorithm",
+      "summary": "824 points on Hacker News",
+      "url": "https://www.quantamagazine.org/teenager-finds-classical-alternative-to-quantum-recommendation-algorithm-20180731/",
+      "date": "2018-07-31",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Darpa Wants Insect-Scale Robots for a Micro-Olympics",
+      "summary": "148 points on Hacker News",
+      "url": "https://spectrum.ieee.org/automaton/robotics/robotics-hardware/darpa-wants-your-insect-scale-robots-for-a-micro-olympics",
+      "date": "2018-07-20",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Firefox Quantum Lands in Beta, Developer Edition",
+      "summary": "896 points on Hacker News",
+      "url": "https://blog.mozilla.org/blog/2017/09/26/firefox-quantum-beta-developer-edition/",
+      "date": "2017-09-26",
+      "tags": [
+        "quantum"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Battery technology may emerge as a trillion-dollar threat to credit markets",
+      "summary": "392 points on Hacker News",
+      "url": "http://www.bloomberg.com/news/articles/2016-10-18/batteries-may-trip-death-spiral-in-3-4-trillion-credit-market",
+      "date": "2016-10-23",
+      "tags": [
+        "battery"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Who works in (mobile) robotics on HN?",
+      "summary": "10 points on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=11378604",
+      "date": "2016-03-29",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "title": "Origami Robot Folds Itself Up, Does Cool Stuff, Dissolves into Nothing",
+      "summary": "160 points on Hacker News",
+      "url": "http://spectrum.ieee.org/automaton/robotics/robotics-hardware/origami-robot-folds-itself-up-does-cool-stuff-dissolves-into-nothing",
+      "date": "2015-05-29",
+      "tags": [
+        "robotics"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Dear John Ternus: How To Lead Apple In 2027 - Engadget",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVNYUy1uM2pkTHJmaUZfWmI4SjBSN2V2bFhjWTBHUHRHanR2ellZaWRqcEdTbnNReWZPUWxuN2l5bE5PcDZqcExjZGlJanJpa2hDNlZKZzJjc3VTSUN2WjR1SGM3aVh3ZGd3S1JrTz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVNYUy1uM2pkTHJmaUZfWmI4SjBSN2V2bFhjWTBHUHRHanR2ellZaWRqcEdTbnNReWZPUWxuN2l5bE5PcDZqcExjZGlJanJpa2hDNlZKZzJjc3VTSUN2WjR1SGM3aVh3ZGd3S1JrTzYtWG04bDVZekktb3hXQXBqMUNR?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Apple Stock At $344: What If China Hits Back? - Trefis",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNcktocFZYRUoyN3dYd3l2TG5aT2daUXNSQVpEa2pXR1pxVFBCOTVuVGFXYk15S3NSQ2xEN21oNlhvVzZJQ0hRb2VaTWp4QWNPWFZPRDV4T2lJdTdLNFY4Z2J3RVdTMndteC1fRl90c0",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcktocFZYRUoyN3dYd3l2TG5aT2daUXNSQVpEa2pXR1pxVFBCOTVuVGFXYk15S3NSQ2xEN21oNlhvVzZJQ0hRb2VaTWp4QWNPWFZPRDV4T2lJdTdLNFY4Z2J3RVdTMndteC1fRl90c05kbUFfMWtqNnBBLWNvd2JWVVZfaGM1RHV1TTdsQzEwZlFTWTRuQnNXX0Ntb1dkYjBUaFktSGdR?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both \"Safe\" AI Plays - 24/7 Wall St.",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHY0OEVmNkFhSHBmaWpXVTV2ZnpuMnFsNXZjejBCVGRCSUNXbzNrVXU2WlQybjEyRkExSWcwMVdINHRjYTg4U3BqOUwwcGFjczVqbmlKbEx6b3NnckZyaWMzMGY1dTE2ZWVoaTRybD",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHY0OEVmNkFhSHBmaWpXVTV2ZnpuMnFsNXZjejBCVGRCSUNXbzNrVXU2WlQybjEyRkExSWcwMVdINHRjYTg4U3BqOUwwcGFjczVqbmlKbEx6b3NnckZyaWMzMGY1dTE2ZWVoaTRybDF6S3BnWHBNa2lLTjJpdzZsMmtGZGZ4cFp4X1BNU21BbDZtbTN4akgzUHdNMm5aeElkN3lQdmRqaElwdkdhWjZVNmYwWDBWbTN5XzVoZUdlQmx6SEJS?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Apple’s AI Spending Strategy Helped it Win 2026. A Smarter Siri Could Help it Win 2027. - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1KbjJqcHU3cWpXRUY2WmhUcW9rTlk4QW1KY0FoQzE3a2VYdlNyVXBXTmVoMFktTnZSY2huZjA3SG8tZU9rMWNORzNnZFE5QUUxMF9CVlhaeEptUGRnTk9SYUR2RVZDd0tDa2dLdTFrb2",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KbjJqcHU3cWpXRUY2WmhUcW9rTlk4QW1KY0FoQzE3a2VYdlNyVXBXTmVoMFktTnZSY2huZjA3SG8tZU9rMWNORzNnZFE5QUUxMF9CVlhaeEptUGRnTk9SYUR2RVZDd0tDa2dLdTFrb29fZw?oc=5",
+      "date": "2026-12-28",
+      "tags": [
+        "Apple"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "2026 芯片榜：苹果依旧第一，但国产自研开始挑战性能上限|苹果|小米|高通|天玑9600 Pro|骁龙8 超级至尊版_新浪新闻 - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE14NTVrS1NLdGR2MUQ5cTlYMndDYTNMNnRQLTRWZEdDaEVsY1I5MlEwTHlkTG1mR3BoTW5JZ2dQaXAxLWxTNE9rdkhfQXdJSDFBMG53Y2lRR3NvaWU4Q01pd0FYRQ?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14NTVrS1NLdGR2MUQ5cTlYMndDYTNMNnRQLTRWZEdDaEVsY1I5MlEwTHlkTG1mR3BoTW5JZ2dQaXAxLWxTNE9rdkhfQXdJSDFBMG53Y2lRR3NvaWU4Q01pd0FYRQ?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单 - 财联社",
+      "summary": "苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单<",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lVHhXZmNuLXFCZzZRWG9YeUtzRU5DMXhWZUg2NXRaRFJxTll3bzlVSXZKbmFkZTlaMFdaWkQtRkdvTno5NDczbQ?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRWVHTjBLNGJkRUdXbWJ5aENqNXZXdFpMN0hYcm1iTXF5TFZTcVVzUkVGNFNCZlh2QnhKT1BBeGxiQ0h0Vk5HdUV1Y0JGQjFBcjF3bkl2VXBhVnBwSVIybmJXcmdHZw?oc=5\" targe",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRWVHTjBLNGJkRUdXbWJ5aENqNXZXdFpMN0hYcm1iTXF5TFZTcVVzUkVGNFNCZlh2QnhKT1BBeGxiQ0h0Vk5HdUV1Y0JGQjFBcjF3bkl2VXBhVnBwSVIybmJXcmdHZw?oc=5",
+      "date": "2026-12-26",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "芯片股暴跌26.3%！苹果、伯克希尔逆势上涨：AI交易出现新对冲标的 - 驱动之家",
+      "summary": "芯片股暴跌26.",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSTFYTDZiU05hWG5haDF5blU0TGNOXzlwSlNEaVpZVWFCQTVCU2NIbGhWU1lpaGVoMVNsVTZ5M0dTWE1HcDdpUld2d2liZzI1WHNtV0hLS18?oc=5",
+      "date": "2026-12-27",
+      "tags": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei Pura X Max UAE Pre-Order: AED 6,199 Reported - shattered.io",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUhxQkh5cnBPRWhtd2xic1JBdHF5eGdfV0pQZlUyd0YtSGNJVFZHV3JicmMxeFoxbFFHZmh6Ni1CUG95bXZjUDhhWmVXT2lZWTFhWkZ2OWUxb0hTUDdHTG8waGFWSGVqODROZHBUYV",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUhxQkh5cnBPRWhtd2xic1JBdHF5eGdfV0pQZlUyd0YtSGNJVFZHV3JicmMxeFoxbFFHZmh6Ni1CUG95bXZjUDhhWmVXT2lZWTFhWkZ2OWUxb0hTUDdHTG8waGFWSGVqODROZHBUYVBwYnZmMlhhWFJlYWRjU0Y3ejlYRTZBZw?oc=5",
+      "date": "2026-12-26",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Huawei Gartner Customers’ Choice: 5.0 on 424 Ratings - shattered.io",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDNCbU5BS2FJWG53S2U0WTd5V2Jic0ZxaUJaUFpxRERsLWxlYWJrT3gtb3pIMU1MXzdUejY0Nzc0YUJTZmNvQmNlVGI4MXBvblBtT2FIY1p3a1drQjV6dGRCMVg0Z0xOZkl0UXVWWF",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDNCbU5BS2FJWG53S2U0WTd5V2Jic0ZxaUJaUFpxRERsLWxlYWJrT3gtb3pIMU1MXzdUejY0Nzc0YUJTZmNvQmNlVGI4MXBvblBtT2FIY1p3a1drQjV6dGRCMVg0Z0xOZkl0UXVWWFNTV3JXVzUyUUVyNVV2cEtmQW5MZ3J0aGZKOWh4QXhRaDVEY0d3Q2ViUTNNcjFjc0s2MGdxN1N0OTlEZ1BRb2c?oc=5",
+      "date": "2026-12-28",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWF",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
+      "date": "2026-12-27",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "Advancing the Agentic World, Building a Solid Silicon Foundation - Huawei",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuOVQ1ODdlX3VPSzlYWDdvbmtDSUYzc3pZaGFpdXEzTnIyRTBIM0RWakFFVnNmWk1acjhjTm5MTmp3Qk00Y0tSVnBTMVhLUFk1c2U3NV92a1oxOHExUTNrN3ctdw?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuOVQ1ODdlX3VPSzlYWDdvbmtDSUYzc3pZaGFpdXEzTnIyRTBIM0RWakFFVnNmWk1acjhjTm5MTmp3Qk00Y0tSVnBTMVhLUFk1c2U3NV92a1oxOHExUTNrN3ctdw?oc=5",
+      "date": "2026-09-17",
+      "tags": [
+        "Huawei"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "单一新业务增收千亿，华为为什么能够一次次抓住时代级的大机会？ - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1HNUlEQnN6aVhtS0xqXzZLVkpmTWxfbWJ4Q2FQd1d6WDFwazVrSUcwNFFrbHRXal9GaHBrcUJVZEQwbzRnbVhQODM2b21HWEFlUW9QOU8yY2hvOGpQN0NWbFdjUS1CbFV6bnlPMEZFY0",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HNUlEQnN6aVhtS0xqXzZLVkpmTWxfbWJ4Q2FQd1d6WDFwazVrSUcwNFFrbHRXal9GaHBrcUJVZEQwbzRnbVhQODM2b21HWEFlUW9QOU8yY2hvOGpQN0NWbFdjUS1CbFV6bnlPMEZFY0c2LWd6RnlsbDhzOTlXTVU?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+        "华为"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "美国芯片出口限制下 中国AI企业加快采用华为芯片 - RFI",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb0dyelVzR1pQV1pNVjl5YkZub21PdFRfUHFBbjJmTktqcGt5aVNXQW9zcmNYY0kwQzl6UjRBNHhXVTlXdVp6QjliSHEtT2stamNXbk56WVhIamo4a29VT18zZ2h2a2g4YXhUaGh4eW",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb0dyelVzR1pQV1pNVjl5YkZub21PdFRfUHFBbjJmTktqcGt5aVNXQW9zcmNYY0kwQzl6UjRBNHhXVTlXdVp6QjliSHEtT2stamNXbk56WVhIamo4a29VT18zZ2h2a2g4YXhUaGh4eWd5eHdzYXF6MHB5UG0wR1JKZzFlUnJ3Uzg5dVB6STZISW9WNEc5RlRBV2xhVzE5X3dET0JZVlRoUGk4dHZtMWgwbmpsSy11S3Rxb3pvNUM1VEdKSVQteHNNdTVXelM5OU1oOHFNT0FWR3ljV0ZQdjA2bVhISk5tR3dZSGVQTXNkaFlyZXJvcTdVbklxWGlCU21vM0lOTHlaUEgyOGQxUUNwREtndmVyZ0tmRHNGdmdSalJSU2pKSEY2QzNUZExidVVXcmk1Rk9JaVpvS1QzNWVOSlZET1o1NW1WZ3ljMGwzR1UwaWpuMEhGOEhjNUtEdms?oc=5",
+      "date": "2026-12-27",
+      "tags": [
+        "华为"
+      ]
+    },
+    {
+      "source": "tech_corps",
+      "title": "医疗AI再添新合作 百洋携手华为云共建医疗垂直大模型 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOXd6akRTZ2NIX1oyYW9hYW55T1plazg4TlFsVmhIUGxoQUhWZUV4ekx2ZzREaWZ0dmN5Y2lSYkNhek1pbThMbDBDMmVXclpEeG5OY0d1M3RleklaeDJlc0VxTVNkQQ?oc=5\" targe",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOXd6akRTZ2NIX1oyYW9hYW55T1plazg4TlFsVmhIUGxoQUhWZUV4ekx2ZzREaWZ0dmN5Y2lSYkNhek1pbThMbDBDMmVXclpEeG5OY0d1M3RleklaeDJlc0VxTVNkQQ?oc=5",
+      "date": "2026-12-27",
+      "tags": [
+        "华为"
+      ]
+    }
+  ]
+}
